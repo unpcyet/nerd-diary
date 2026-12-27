@@ -22,8 +22,8 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## Copa América
 
 ## LaLiga
-[LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (1st Half)](https://dailymotion.com/video/xbr6uqy)  
-[LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (2nd Half)](https://dailymotion.com/video/xbr6yza)
+* [LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (1st Half)](https://dailymotion.com/video/xbr6uqy)  
+* [LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (2nd Half)](https://dailymotion.com/video/xbr6yza)
 ### Copa Del Rey
 
 ## Ligue 1
@@ -39,8 +39,8 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ### Coppa Italia
 
 ### Supercoppa Italiana
-[Supercoppa Italiana 2026/2027 Finale ⚽ Inter Milan vs Lazio (1st Half)](https://dailymotion.com/video/xc7lhh2)  
-[Supercoppa Italiana 2026/2027 Finale ⚽ Inter Milan vs Lazio (2nd Half)](https://dailymotion.com/video/xc7lhha)
+* [Supercoppa Italiana 2026/2027 Finale ⚽ Inter Milan vs Lazio (1st Half)](https://dailymotion.com/video/xc7lhh2)  
+* [Supercoppa Italiana 2026/2027 Finale ⚽ Inter Milan vs Lazio (2nd Half)](https://dailymotion.com/video/xc7lhha)
 
 ## UEFA Champions League
 * [UCL 2024/2025 Semifinal ⚽ FC Barcelona vs Inter Milan (1st Leg & 1st Half)](https://dailymotion.com/video/x9isjgo)  
