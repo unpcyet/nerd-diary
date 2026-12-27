@@ -50,10 +50,10 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 * [UEFA Champions League 2025/2026 Final ⚽ Paris Saint-Germain vs Arsenal (2nd Half)](https://dailymotion.com/video/xad13e2)  
 * [UEFA Champions League 2025/2026 Semifinal ⚽ Paris Saint Germain vs FC Bayern Munich (1st Leg)](https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026)  
 * [UEFA Champions League 2025/2026 Semifinal ⚽ Paris Saint Germain vs FC Bayern Munich (2nd Leg)](https://dailymotion.com/video/xaqx6va)  
-* [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid (1st Half)](https://dailymotion.com/video/xc3zjpu)  
-* [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid (2nd Half)](https://dailymotion.com/video/xc40adq)  
 * [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ FC Barcelona vs Manchester City (1st Half)](https://dailymotion.com/video/xc3okq2)  
 * [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ FC Barcelona vs Manchester City (2nd Half)](https://dailymotion.com/video/xc3ozhq)
+* [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid (1st Half)](https://dailymotion.com/video/xc3zjpu)  
+* [UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid (2nd Half)](https://dailymotion.com/video/xc40adq)  
 
 ## UEFA Europa League
 
