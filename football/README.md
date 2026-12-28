@@ -23,6 +23,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 
 ## LaLiga
 * LaLiga 2026⧸2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid ：[1st Half](https://dailymotion.com/video/xbr6uqy) & [2nd Half](https://dailymotion.com/video/xbr6yza)
+* LaLiga 2026⧸2027 Jornada 17 ⚽ FC Barcelona vs Real Sociedad ：[Full Match](https://reddit.com/r/footballhighlights/comments/1yozfnd/barcelona_vs_real_sociedad_la_liga_19dec2026)
 ### Copa Del Rey
 
 ## Ligue 1
@@ -32,7 +33,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## Premier League
 
 ### EFL Cup
-
+* EFL Cup 2026⧸2027 Quarter-finals ⚽ Liverpool vs Bournemouth ：[Full Match](https://www.youtube.com/watch?v=zFuY34qkwRY)
 ## Serie A
 
 ### Coppa Italia
@@ -53,5 +54,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## UEFA Euros
 
 ## UEFA Nations League
+* UEFA Nations League 2027 League Phase Matchday 6 ⚽ Spain vs England ：[Full Match](https://reddit.com/r/footballhighlights/comments/1xx6ifs/spain_vs_england_nations_league_15nov2026)
 
 ## World Cup
+* World Cup 2026 Semi-finals ⚽ France vs Spain ：[Full Match](https://reddit.com/r/footballhighlights/comments/1yj317s/requestworld_cup_2026france_vs_spain1472026)
