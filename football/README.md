@@ -22,8 +22,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## Copa América
 
 ## LaLiga
-* [LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (1st Half)](https://dailymotion.com/video/xbr6uqy)  
-* [LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid (2nd Half)](https://dailymotion.com/video/xbr6yza)
+* LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid ：[1st Half](https://dailymotion.com/video/xbr6uqy) & [2nd Half](https://dailymotion.com/video/xbr6yza)
 ### Copa Del Rey
 
 ## Ligue 1
