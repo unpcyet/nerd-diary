@@ -22,7 +22,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## Copa América
 
 ## LaLiga
-* LaLiga 2026/2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid ：[1st Half](https://dailymotion.com/video/xbr6uqy) & [2nd Half](https://dailymotion.com/video/xbr6yza)
+* LaLiga 2026⧸2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid ：[1st Half](https://dailymotion.com/video/xbr6uqy) & [2nd Half](https://dailymotion.com/video/xbr6yza)
 ### Copa Del Rey
 
 ## Ligue 1
@@ -38,15 +38,15 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ### Coppa Italia
 
 ### Supercoppa Italiana
-* Supercoppa Italiana 2026/2027 Finale ⚽ Inter Milan vs Lazio ：[1st Half](https://dailymotion.com/video/xc7lhh2) & [2nd Half](https://dailymotion.com/video/xc7lhha)
+* Supercoppa Italiana 2026⧸2027 Finale ⚽ Inter Milan vs Lazio ：[1st Half](https://dailymotion.com/video/xc7lhh2) & [2nd Half](https://dailymotion.com/video/xc7lhha)
 
 ## UEFA Champions League
-* UEFA Champions League 2024/2025 Semifinal ⚽ FC Barcelona vs Inter Milan ：[1st Leg & 1st Half](https://dailymotion.com/video/x9isjgo), [1st Leg & 2nd Half](https://dailymotion.com/video/x9ismyq) & [2nd Leg](https://dailymotion.com/video/x9j312q)  
+* UEFA Champions League 2024⧸2025 Semifinal ⚽ FC Barcelona vs Inter Milan ：[1st Leg & 1st Half](https://dailymotion.com/video/x9isjgo), [1st Leg & 2nd Half](https://dailymotion.com/video/x9ismyq) & [2nd Leg](https://dailymotion.com/video/x9j312q)  
 * UEFA Champions League 2024⧸2025 Final ⚽ Paris Saint-Germain vs Inter Milan ：[1st Half](https://dailymotion.com/video/x9km512) & [2nd Half](https://dailymotion.com/video/x9kmbi4)  
-* UEFA Champions League 2025/2026 Semifinal ⚽ Paris Saint-Germain vs FC Bayern Munich ：[1st Leg](https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026) & [2nd Leg](https://dailymotion.com/video/xaqx6va)  
-* UEFA Champions League 2025/2026 Final ⚽ Paris Saint-Germain vs Arsenal ：[1st Half](https://dailymotion.com/video/xacmp28) & [2nd Half](https://dailymotion.com/video/xad13e2)  
-* UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ FC Barcelona vs Manchester City ：[1st Half)](https://dailymotion.com/video/xc3okq2) & [2nd Half](https://dailymotion.com/video/xc3ozhq)  
-* UEFA Champions League 2026/2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid ：[1st Half](https://dailymotion.com/video/xc3zjpu) & [2nd Half](https://dailymotion.com/video/xc40adq)
+* UEFA Champions League 2025⧸2026 Semifinal ⚽ Paris Saint-Germain vs FC Bayern Munich ：[1st Leg](https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026) & [2nd Leg](https://dailymotion.com/video/xaqx6va)  
+* UEFA Champions League 2025⧸2026 Final ⚽ Paris Saint-Germain vs Arsenal ：[1st Half](https://dailymotion.com/video/xacmp28) & [2nd Half](https://dailymotion.com/video/xad13e2)  
+* UEFA Champions League 2026⧸2027 League Phase Matchday 6 ⚽ FC Barcelona vs Manchester City ：[1st Half](https://dailymotion.com/video/xc3okq2) & [2nd Half](https://dailymotion.com/video/xc3ozhq)  
+* UEFA Champions League 2026⧸2027 League Phase Matchday 6 ⚽ Arsenal vs Real Madrid ：[1st Half](https://dailymotion.com/video/xc3zjpu) & [2nd Half](https://dailymotion.com/video/xc40adq)
 
 ## UEFA Europa League
 
