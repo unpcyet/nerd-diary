@@ -54,7 +54,8 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## UEFA Euros
 
 ## UEFA Nations League
-* UEFA Nations League 2027 League Phase Matchday 6 ⚽ Spain vs England ：[Full Match](https://reddit.com/r/footballhighlights/comments/1xx6ifs/spain_vs_england_nations_league_15nov2026)
+* UEFA Nations League 2027 League Phase (League A &
+Group A3) Matchday 6 ⚽ Spain vs England ：[Full Match](https://reddit.com/r/footballhighlights/comments/1xx6ifs/spain_vs_england_nations_league_15nov2026)
 
 ## World Cup
 * World Cup 2026 Semi-finals ⚽ France vs Spain ：[Full Match](https://reddit.com/r/footballhighlights/comments/1yj317s/requestworld_cup_2026france_vs_spain1472026)
