@@ -46,7 +46,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 * [UEFA Champions League 2024/2025 Semifinal ⚽ FC Barcelona vs Inter Milan (1st Leg & 1st Half)](https://dailymotion.com/video/x9isjgo)  
 * [UEFA Champions League 2024/2025 Semifinal ⚽ FC Barcelona vs Inter Milan (1st Leg & 2nd Half)](https://dailymotion.com/video/x9ismyq)  
 * [UEFA Champions League 2024/2025 Semifinal ⚽ FC Barcelona vs Inter Milan (2nd Leg)](https://dailymotion.com/video/x9j312q)  
-* UEFA Champions League 2024⧸2025 Final ⚽ Paris Saint-Germain vs Inter Milan [1st Half](https://dailymotion.com/video/x9km512) & [2nd Half](https://dailymotion.com/video/x9kmbi4)  
+* UEFA Champions League 2024⧸2025 Final ⚽ Paris Saint-Germain vs Inter Milan ：[1st Half](https://dailymotion.com/video/x9km512) & [2nd Half](https://dailymotion.com/video/x9kmbi4)  
 * [UEFA Champions League 2025/2026 Final ⚽ Paris Saint-Germain vs Arsenal (1st Half)](https://dailymotion.com/video/xacmp28)  
 * [UEFA Champions League 2025/2026 Final ⚽ Paris Saint-Germain vs Arsenal (2nd Half)](https://dailymotion.com/video/xad13e2)  
 * [UEFA Champions League 2025/2026 Semifinal ⚽ Paris Saint-Germain vs FC Bayern Munich (1st Leg)](https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026)  
