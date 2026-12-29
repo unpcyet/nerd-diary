@@ -24,6 +24,7 @@ __Berbagai Kemungkinan yang terjadi di Drama Salah yang merasa "disalahkan" atas
 ## LaLiga
 * LaLiga 2026⧸2027 Jornada 10 ⚽ FC Barcelona vs Real Madrid ：[1st Half](https://dailymotion.com/video/xbr6uqy) & [2nd Half](https://dailymotion.com/video/xbr6yza)
 * LaLiga 2026⧸2027 Jornada 17 ⚽ FC Barcelona vs Real Sociedad ：[Full Match](https://reddit.com/r/footballhighlights/comments/1yozfnd/barcelona_vs_real_sociedad_la_liga_19dec2026)
+* LaLiga 2026⧸2027 Jornada 17 ⚽ FC Barcelona vs Real Sociedad ：[Full Match](https://store-eu-par-9.gofile.io/download/web/a086cded-35d7-48be-ae6d-89fccba16cc6/beIN%20TOD%20EN.mp4)
 ### Copa Del Rey
 
 ## Ligue 1
