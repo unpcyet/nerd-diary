@@ -96,15 +96,10 @@ __UEFA Euros:__
 
 __UEFA Nations League:__
 ```markdown
-
-```
-
-* UEFA Nations League 2027 League Phase (League A &
-```markdown
-Group A3) Matchday 6 ⚽ Spain vs England ：[Full Match](https://reddit.com/r/footballhighlights/comments/1xx6ifs/spain_vs_england_nations_league_15nov2026)
+* UEFA Nations League 2027 | UEFA Nations League 2027 League Phase (League A & Group A3) Matchday 6 Spain vs England = https://reddit.com/r/footballhighlights/comments/1xx6ifs/spain_vs_england_nations_league_15nov2026
 ```
 
 __World Cup:__
 ```markdown
-* World Cup 2026 Semi-finals ⚽ France vs Spain ：[Full Match](https://reddit.com/r/footballhighlights/comments/1yj317s/requestworld_cup_2026france_vs_spain1472026)
+* World Cup 2026 | World Cup 2026 Semi-finals France vs Spain = https://reddit.com/r/footballhighlights/comments/1yj317s/requestworld_cup_2026france_vs_spain1472026
 ```
