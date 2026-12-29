@@ -47,8 +47,8 @@ __DFB-Pokal:__
 
 __EFL Cup:__
 ```markdown
-* EFL Cup 2026/2027 | EFL Cup 2026/2027 Quarter-finals ⚽ Liverpool vs Bournemouth = https://www.youtube.com/watch?v=zFuY34qkwRY | EFL Cup 2026/2027 Quarter-finals ⚽ Arsenal vs Chelsea = https://www.youtube.com/watch?v=zFuY34qkwRY
-* EFL Cup 2027/2028 | EFL Cup 2027/2028 Quarter-finals ⚽ Liverpool vs Bournemouth = https://www.youtube.com/watch?v=zFuY34qkwRY (1st Half) & https://www.youtube.com/watch?v=zFuY34qkwRY (2nd Half)
+* EFL Cup 2026/2027 | EFL Cup 2026/2027 Quarter-finals Liverpool vs Bournemouth = https://www.youtube.com/watch?v=zFuY34qkwRY | EFL Cup 2026/2027 Quarter-finals Arsenal vs Chelsea = https://www.youtube.com/watch?v=zFuY34qkwRY
+* EFL Cup 2027/2028 | EFL Cup 2027/2028 Quarter-finals Liverpool vs Bournemouth = https://www.youtube.com/watch?v=zFuY34qkwRY (1st Half) & https://www.youtube.com/watch?v=zFuY34qkwRY (2nd Half)
 ```
 
 __LaLiga:__
