@@ -75,7 +75,7 @@ __Serie A:__
 
 __Supercoppa Italiana:__
 ```markdown
-* Supercoppa Italiana 2026/2027 | Supercoppa Italiana 2026/2027 Finale Inter Milan vs Lazio = https://dailymotion.com/video/xc7lhh2 (1st Half) & https://dailymotion.com/video/xc7lhha (2nd Half)
+* Supercoppa Italiana 2026/2027 | Supercoppa Italiana 2026/2027 Finale Inter Milan vs Lazio = https://www.youtube.com/watch?v=k-n_U97cfHA or  https://dailymotion.com/video/xc7lhh2 (1st Half) & https://dailymotion.com/video/xc7lhha (2nd Half)
 ```
 
 __UEFA Champions League:__
