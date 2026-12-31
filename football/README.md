@@ -53,7 +53,7 @@ __EFL Cup:__
 
 __LaLiga:__
 ```markdown
-* LaLiga 2026/2027 | LaLiga 2026/2027 Jornada 10 FC Barcelona vs Real Madrid = https://dailymotion.com/video/xbr6uqy (1st Half) & https://dailymotion.com/video/xbr6yza (2nd Half) ⚽ LaLiga 2026/2027 Jornada 17 FC Barcelona vs Real Sociedad = https://reddit.com/r/footballhighlights/comments/1yozfnd/barcelona_vs_real_sociedad_la_liga_19dec2026
+* LaLiga 2026/2027 | LaLiga 2026/2027 Jornada 10 FC Barcelona vs Real Madrid = https://dailymotion.com/video/xbr6uqy (1st Half) + https://dailymotion.com/video/xbr6yza (2nd Half) ⚽ LaLiga 2026/2027 Jornada 17 FC Barcelona vs Real Sociedad = https://reddit.com/r/footballhighlights/comments/1yozfnd/barcelona_vs_real_sociedad_la_liga_19dec2026
 
 LaLiga 2026/2027 Jornada 17 ⚽ FC Barcelona vs Real Sociedad ：[Full Match](https://store-eu-par-9.gofile.io/download/web/a086cded-35d7-48be-ae6d-89fccba16cc6/beIN%20TOD%20EN.mp4)
 ```
@@ -75,14 +75,14 @@ __Serie A:__
 
 __Supercoppa Italiana:__
 ```markdown
-* Supercoppa Italiana 2026/2027 | Supercoppa Italiana 2026/2027 Finale Inter Milan vs Lazio = https://www.youtube.com/watch?v=k-n_U97cfHA or https://dailymotion.com/video/xc7lhh2 (1st Half) & https://dailymotion.com/video/xc7lhha (2nd Half)
+* Supercoppa Italiana 2026/2027 | Supercoppa Italiana 2026/2027 Finale Inter Milan vs Lazio = https://www.youtube.com/watch?v=k-n_U97cfHA or https://dailymotion.com/video/xc7lhh2 (1st Half) + https://dailymotion.com/video/xc7lhha (2nd Half)
 ```
 
 __UEFA Champions League:__
 ```markdown
-* UEFA Champions League 2024/2025 | UEFA Champions League 2024/2025 Semi-finals FC Barcelona vs Inter Milan = https://dailymotion.com/video/x9isjgo (1st Leg & 1st Half), https://dailymotion.com/video/x9ismyq (1st Leg & 2nd Half), and https://dailymotion.com/video/x9j312q (2nd Leg) ⚽ UEFA Champions League 2024/2025 Final Paris Saint-Germain vs Inter Milan = https://dailymotion.com/video/x9km512 (1st Half) & https://dailymotion.com/video/x9kmbi4 (2nd Half)  
-* UEFA Champions League 2025/2026 | UEFA Champions League 2025/2026 Semi-finals Paris Saint-Germain vs FC Bayern Munich = https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026 (1st Leg) & https://dailymotion.com/video/xaqx6va (2nd Leg) ⚽ UEFA Champions League 2025/2026 Final Paris Saint-Germain vs Arsenal = https://dailymotion.com/video/xacmp28 (1st Half) & https://dailymotion.com/video/xad13e2 (2nd Half)  
-* UEFA Champions League 2026/2027 | UEFA Champions League 2026/2027 League Phase Matchday 6 FC Barcelona vs Manchester City = https://dailymotion.com/video/xc3okq2 (1st Half) & https://dailymotion.com/video/xc3ozhq (2nd Half) ⚽ UEFA Champions League 2026/2027 League Phase Matchday 6 Arsenal vs Real Madrid = https://dailymotion.com/video/xc3zjpu (1st Half) & https://dailymotion.com/video/xc40adq (2nd Half)
+* UEFA Champions League 2024/2025 | UEFA Champions League 2024/2025 Semi-finals FC Barcelona vs Inter Milan = https://dailymotion.com/video/x9isjgo (1st Leg & 1st Half) + https://dailymotion.com/video/x9ismyq (1st Leg & 2nd Half) & https://dailymotion.com/video/x9j312q (2nd Leg) ⚽ UEFA Champions League 2024/2025 Final Paris Saint-Germain vs Inter Milan = https://dailymotion.com/video/x9km512 (1st Half) + https://dailymotion.com/video/x9kmbi4 (2nd Half)  
+* UEFA Champions League 2025/2026 | UEFA Champions League 2025/2026 Semi-finals Paris Saint-Germain vs FC Bayern Munich = https://reddit.com/r/footballhighlights/comments/1syf0hr/psg_vs_bayern_munich_champions_league_28apr2026 (1st Leg) & https://dailymotion.com/video/xaqx6va (2nd Leg) ⚽ UEFA Champions League 2025/2026 Final Paris Saint-Germain vs Arsenal = https://dailymotion.com/video/xacmp28 (1st Half) + https://dailymotion.com/video/xad13e2 (2nd Half)  
+* UEFA Champions League 2026/2027 | UEFA Champions League 2026/2027 League Phase Matchday 6 FC Barcelona vs Manchester City = https://dailymotion.com/video/xc3okq2 (1st Half) + https://dailymotion.com/video/xc3ozhq (2nd Half) ⚽ UEFA Champions League 2026/2027 League Phase Matchday 6 Arsenal vs Real Madrid = https://dailymotion.com/video/xc3zjpu (1st Half) + https://dailymotion.com/video/xc40adq (2nd Half)
 ```
 
 __UEFA Europa League:__
