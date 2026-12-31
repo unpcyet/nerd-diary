@@ -48,7 +48,7 @@ __DFB-Pokal:__
 
 __EFL Cup:__
 ```markdown
-* EFL Cup 2026/2027 | EFL Cup 2026/2027 Quarter-finals Liverpool vs Bournemouth = ?
+* EFL Cup 2026/2027 | EFL Cup 2026/2027 Quarter-finals: Liverpool vs Bournemouth = ?
 ```
 
 __LaLiga:__
